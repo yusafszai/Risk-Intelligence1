@@ -1,0 +1,12 @@
+flask
+flask-cors
+requests
+pandas
+beautifulsoup4
+duckduckgo-search
+markdown
+openpyxl
+scikit-learn
+matplotlib
+seaborn
+gunicorn
